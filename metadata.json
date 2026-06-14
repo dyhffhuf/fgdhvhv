@@ -1,0 +1,8 @@
+{
+  "name": "Remix: الهكر القيادة كنعان",
+  "description": "تطبيق تعليمي وتقني لتأمين الحسابات وحل مشكلات الحظر على منصات التواصل الاجتماعي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
